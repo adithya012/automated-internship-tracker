@@ -7,7 +7,7 @@ An open-source, automatically updated list of IT internship opportunities in Ind
 <!-- JOBS:START -->
 ## Latest internship listings
 
-> Last refreshed: **2026-12-18 05:35 UTC** · **1 listings** · Automatically updated every six hours.
+> Last refreshed: **2026-12-18 12:58 UTC** · **1 listings** · Automatically updated every six hours.
 
 Listings are collected from public sources. Verify eligibility and deadlines on the original application page.
 
