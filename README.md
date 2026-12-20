@@ -7,9 +7,11 @@ An open-source, automatically updated list of IT internship opportunities in Ind
 <!-- JOBS:START -->
 ## Latest internship listings
 
-> Last refreshed: **2026-12-20 12:34 UTC** · **1 listings** · Automatically updated every six hours.
+> Last refreshed: **2026-12-20 21:44 UTC** · **0 listings** · Automatically updated every six hours.
 
 Listings are collected from public sources. Verify eligibility and deadlines on the original application page.
+
+No matching internships were returned by the configured sources in this run.
 
 ### Software Engineering
 
@@ -29,9 +31,7 @@ _No matching listings currently available._
 
 ### Other IT Internships
 
-| Company | Internship role | Location | Age | Source | Apply |
-|---|---|---|---|---|---|
-| Pergolux | Campaign Coordinator Intern | Berlin \| Global Team | 29 days ago | Arbeitnow | [Apply](https://www.arbeitnow.com/jobs/companies/pergolux/campaign-coordinator-intern-berlin-177943) |
+_No matching listings currently available._
 
 ### Sources and attribution
 
